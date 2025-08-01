@@ -1,0 +1,34 @@
+com.example.soulmate_ai.app-jetified-lifecycle-process-2.7.0-0 /home/sakshi/.gradle/caches/8.12/transforms/0c7cd1674da718ccee593f79cf8da244/transformed/jetified-lifecycle-process-2.7.0/res
+com.example.soulmate_ai.app-jetified-window-1.2.0-1 /home/sakshi/.gradle/caches/8.12/transforms/197f12b192a3f06912c946d4cbd2dd7d/transformed/jetified-window-1.2.0/res
+com.example.soulmate_ai.app-fragment-1.7.1-2 /home/sakshi/.gradle/caches/8.12/transforms/1c8746a36ac065afed39d95b2852a559/transformed/fragment-1.7.1/res
+com.example.soulmate_ai.app-core-runtime-2.2.0-3 /home/sakshi/.gradle/caches/8.12/transforms/1d33f966f1aab687e952d4b7cce6845e/transformed/core-runtime-2.2.0/res
+com.example.soulmate_ai.app-lifecycle-livedata-core-2.7.0-4 /home/sakshi/.gradle/caches/8.12/transforms/1e1e86d9fc1ea8180a98a95859125403/transformed/lifecycle-livedata-core-2.7.0/res
+com.example.soulmate_ai.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-5 /home/sakshi/.gradle/caches/8.12/transforms/23f1459f3a17c3f297faa9e854d895db/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/res
+com.example.soulmate_ai.app-jetified-annotation-experimental-1.4.0-6 /home/sakshi/.gradle/caches/8.12/transforms/25a37e5cf0f4e5220cbf7cafe9249990/transformed/jetified-annotation-experimental-1.4.0/res
+com.example.soulmate_ai.app-jetified-tracing-1.2.0-7 /home/sakshi/.gradle/caches/8.12/transforms/27003765dae66b7dc3bf878451ba1684/transformed/jetified-tracing-1.2.0/res
+com.example.soulmate_ai.app-jetified-core-1.0.0-8 /home/sakshi/.gradle/caches/8.12/transforms/449958d8d573c37840f9e10ca78b3740/transformed/jetified-core-1.0.0/res
+com.example.soulmate_ai.app-jetified-window-java-1.2.0-9 /home/sakshi/.gradle/caches/8.12/transforms/51d67b28f04358995f888f3317b40779/transformed/jetified-window-java-1.2.0/res
+com.example.soulmate_ai.app-core-1.13.1-10 /home/sakshi/.gradle/caches/8.12/transforms/66aa7f682cf61ffe3ee75db6ee238d77/transformed/core-1.13.1/res
+com.example.soulmate_ai.app-jetified-savedstate-1.2.1-11 /home/sakshi/.gradle/caches/8.12/transforms/7f734b899c9b5bcf473e5c8a79b68b93/transformed/jetified-savedstate-1.2.1/res
+com.example.soulmate_ai.app-lifecycle-viewmodel-2.7.0-12 /home/sakshi/.gradle/caches/8.12/transforms/84addddb59162e1cea52976d5f2c6cc1/transformed/lifecycle-viewmodel-2.7.0/res
+com.example.soulmate_ai.app-jetified-startup-runtime-1.1.1-13 /home/sakshi/.gradle/caches/8.12/transforms/85879f220671a879b538e8ef16ed1744/transformed/jetified-startup-runtime-1.1.1/res
+com.example.soulmate_ai.app-jetified-profileinstaller-1.3.1-14 /home/sakshi/.gradle/caches/8.12/transforms/a41c77be64ae79775eea5abf0296f1bb/transformed/jetified-profileinstaller-1.3.1/res
+com.example.soulmate_ai.app-lifecycle-runtime-2.7.0-15 /home/sakshi/.gradle/caches/8.12/transforms/aa55b2079cbc673a6a445c1850daa153/transformed/lifecycle-runtime-2.7.0/res
+com.example.soulmate_ai.app-jetified-lifecycle-livedata-core-ktx-2.7.0-16 /home/sakshi/.gradle/caches/8.12/transforms/dc0590902d0fbba9efca7bc74a8bc4cb/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/res
+com.example.soulmate_ai.app-jetified-activity-1.8.1-17 /home/sakshi/.gradle/caches/8.12/transforms/e60d7cc8f585e105683d15c0883739b4/transformed/jetified-activity-1.8.1/res
+com.example.soulmate_ai.app-lifecycle-livedata-2.7.0-18 /home/sakshi/.gradle/caches/8.12/transforms/e72f610bb8a20735f78a04c908b9b793/transformed/lifecycle-livedata-2.7.0/res
+com.example.soulmate_ai.app-jetified-core-ktx-1.13.1-19 /home/sakshi/.gradle/caches/8.12/transforms/e7b4e62af0008ea11d5619489212cc48/transformed/jetified-core-ktx-1.13.1/res
+com.example.soulmate_ai.app-release-20 /home/sakshi/.pub-cache/hosted/pub.dev/audioplayers_android-5.2.1/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.example.soulmate_ai.app-release-21 /home/sakshi/.pub-cache/hosted/pub.dev/device_apps-2.2.0/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.example.soulmate_ai.app-release-22 /home/sakshi/.pub-cache/hosted/pub.dev/flutter_tts-3.8.5/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.example.soulmate_ai.app-release-23 /home/sakshi/.pub-cache/hosted/pub.dev/path_provider_android-2.2.17/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.example.soulmate_ai.app-release-24 /home/sakshi/.pub-cache/hosted/pub.dev/permission_handler_android-12.1.0/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.example.soulmate_ai.app-release-25 /home/sakshi/.pub-cache/hosted/pub.dev/speech_to_text-7.2.0/android/build/intermediates/packaged_res/release/packageReleaseResources
+com.example.soulmate_ai.app-pngs-26 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/build/generated/res/pngs/release
+com.example.soulmate_ai.app-resValues-27 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/build/generated/res/resValues/release
+com.example.soulmate_ai.app-packageReleaseResources-28 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/build/intermediates/incremental/release/packageReleaseResources/merged.dir
+com.example.soulmate_ai.app-packageReleaseResources-29 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/build/intermediates/incremental/release/packageReleaseResources/stripped.dir
+com.example.soulmate_ai.app-merged-not-compiled-resources-30 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/build/intermediates/merged-not-compiled-resources/release
+com.example.soulmate_ai.app-release-31 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/build/intermediates/merged_res/release/mergeReleaseResources
+com.example.soulmate_ai.app-main-32 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/src/main/res
+com.example.soulmate_ai.app-release-33 /mnt/c/Users/Nand Kishor/Desktop/soulmate_ai/android/app/src/release/res
